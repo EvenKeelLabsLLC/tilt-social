@@ -1,0 +1,1287 @@
+{
+  "library": "Tilt footage, first batch",
+  "app": "Tilt",
+  "app_version": "1.7.0",
+  "build": "74",
+  "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+  "device": "iPhone 16 Pro Max simulator, iOS 26.5, light mode, en-US, status bar 9:41",
+  "format": "H.264 MP4, constant 30 fps, 1320x2868, no audio",
+  "demo_data": "Made-up tasks only; no real names, nothing about health",
+  "updated": "2026-12-11",
+  "clips": [
+    {
+      "file": "brain-dump_take-1_v1.7.0.mp4",
+      "raw": "raw/brain-dump_take-1_v1.7.0.mp4",
+      "tool": "Brain dump",
+      "take": 1,
+      "task": "buy milk / call the dentist 15 min / pack gym bag tonight",
+      "duration_s": 16.13,
+      "raw_duration_s": 16.13,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.89
+        },
+        {
+          "moment": "result",
+          "at": 11.16
+        },
+        {
+          "moment": "finish",
+          "at": 14.07
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 5387351,
+      "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "brain-dump_take-2_v1.7.0.mp4",
+      "raw": "raw/brain-dump_take-2_v1.7.0.mp4",
+      "tool": "Brain dump",
+      "take": 2,
+      "task": "pay the water bill / email the coach friday / book a haircut 30 min",
+      "duration_s": 17.19,
+      "raw_duration_s": 17.19,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.83
+        },
+        {
+          "moment": "result",
+          "at": 12.21
+        },
+        {
+          "moment": "finish",
+          "at": 15.19
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 5713994,
+      "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "bring-it-in_take-1_v1.7.0.mp4",
+      "raw": "raw/bring-it-in_take-1_v1.7.0.mp4",
+      "tool": "Bring it in",
+      "take": 1,
+      "task": "Paste: five class reminders (made up)",
+      "duration_s": 13.14,
+      "raw_duration_s": 13.14,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.86
+        },
+        {
+          "moment": "result",
+          "at": 7.73
+        },
+        {
+          "moment": "finish",
+          "at": 11.08
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 5459930,
+      "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "bring-it-in_take-2_v1.7.0.mp4",
+      "raw": "raw/bring-it-in_take-2_v1.7.0.mp4",
+      "tool": "Bring it in",
+      "take": 2,
+      "task": "Photo: Room 12 flyer (made-up demo flyer, 5 dates)",
+      "duration_s": 19.91,
+      "raw_duration_s": 19.91,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.84
+        },
+        {
+          "moment": "result",
+          "at": 12.32
+        },
+        {
+          "moment": "finish",
+          "at": 17.69
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 12157146,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Photo is a free-tier import (3 free); the done card mentions Plus for dates past tomorrow."
+      ]
+    },
+    {
+      "file": "capture_take-1_v1.7.0.mp4",
+      "raw": "raw/capture_take-1_v1.7.0.mp4",
+      "tool": "Capture",
+      "take": 1,
+      "task": "Email the landlord tomorrow 9am #home",
+      "duration_s": 13.12,
+      "raw_duration_s": 13.12,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.86
+        },
+        {
+          "moment": "result",
+          "at": 8.3
+        },
+        {
+          "moment": "finish",
+          "at": 11.02
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 3992580,
+      "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "capture_take-2_v1.7.0.mp4",
+      "raw": "raw/capture_take-2_v1.7.0.mp4",
+      "tool": "Capture",
+      "take": 2,
+      "task": "Return the library books 15 min",
+      "duration_s": 12.45,
+      "raw_duration_s": 12.45,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.82
+        },
+        {
+          "moment": "result",
+          "at": 7.56
+        },
+        {
+          "moment": "finish",
+          "at": 10.33
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 3763262,
+      "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "check-in_take-1_v1.7.0.mp4",
+      "raw": "raw/check-in_take-1_v1.7.0.mp4",
+      "tool": "Check-in",
+      "take": 1,
+      "task": null,
+      "duration_s": 14.68,
+      "raw_duration_s": 14.68,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.89
+        },
+        {
+          "moment": "result",
+          "at": 1.89
+        },
+        {
+          "moment": "finish",
+          "at": 11.3
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 6639700,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Check-in is the beam on Today and the full check-in screen."
+      ]
+    },
+    {
+      "file": "check-in_take-2_v1.7.0.mp4",
+      "raw": "raw/check-in_take-2_v1.7.0.mp4",
+      "tool": "Check-in",
+      "take": 2,
+      "task": null,
+      "duration_s": 12.22,
+      "raw_duration_s": 12.22,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 0.81
+        },
+        {
+          "moment": "result",
+          "at": 3.46
+        },
+        {
+          "moment": "finish",
+          "at": 10.16
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 5274651,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Check-in is the beam on Today and the full check-in screen."
+      ]
+    },
+    {
+      "file": "cornerman_take-1_v1.7.0.mp4",
+      "raw": "raw/cornerman_take-1_v1.7.0.mp4",
+      "tool": "Work alongside (Cornerman)",
+      "take": 1,
+      "task": "Sign the permission slip for the field trip",
+      "duration_s": 39.1,
+      "raw_duration_s": 621.59,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.84
+        },
+        {
+          "moment": "result",
+          "at": 12.34
+        },
+        {
+          "moment": "5-minute check-in",
+          "at": 18.34
+        },
+        {
+          "moment": "finish",
+          "at": 31.17
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 16.34,
+          "raw_from": 16.34,
+          "raw_to": 309.48,
+          "real_skipped_s": 293.1,
+          "caption_hint": "5 minutes later",
+          "what": "Cornerman: first 5 minutes"
+        },
+        {
+          "clip_at": 27.18,
+          "raw_from": 320.32,
+          "raw_to": 609.67,
+          "real_skipped_s": 289.3,
+          "caption_hint": "5 minutes later",
+          "what": "Cornerman: last 5 minutes"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 11876594,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "10-minute Cornerman (shortest length). Clip keeps the start, the 5-minute check-in and the finish."
+      ]
+    },
+    {
+      "file": "cornerman_take-2_v1.7.0.mp4",
+      "raw": "raw/cornerman_take-2_v1.7.0.mp4",
+      "tool": "Work alongside (Cornerman)",
+      "take": 2,
+      "task": "Call the dentist to move the cleaning",
+      "duration_s": 36.23,
+      "raw_duration_s": 617.94,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.84
+        },
+        {
+          "moment": "result",
+          "at": 8.66
+        },
+        {
+          "moment": "5-minute check-in",
+          "at": 14.66
+        },
+        {
+          "moment": "finish",
+          "at": 28.42
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 12.66,
+          "raw_from": 12.66,
+          "raw_to": 305.77,
+          "real_skipped_s": 293.1,
+          "caption_hint": "5 minutes later",
+          "what": "Cornerman: first 5 minutes"
+        },
+        {
+          "clip_at": 24.42,
+          "raw_from": 317.53,
+          "raw_to": 606.13,
+          "real_skipped_s": 288.6,
+          "caption_hint": "5 minutes later",
+          "what": "Cornerman: last 5 minutes"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 11674111,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "10-minute Cornerman (shortest length). Clip keeps the start, the 5-minute check-in and the finish."
+      ]
+    },
+    {
+      "file": "focus_take-1_v1.7.0.mp4",
+      "raw": "raw/focus_take-1_v1.7.0.mp4",
+      "tool": "Focus",
+      "take": 1,
+      "task": "Write the email to the landlord about the leak",
+      "duration_s": 19.53,
+      "raw_duration_s": 133.63,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.91
+        },
+        {
+          "moment": "result",
+          "at": 7.97
+        },
+        {
+          "moment": "finish",
+          "at": 16.42
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 11.97,
+          "raw_from": 11.97,
+          "raw_to": 126.07,
+          "real_skipped_s": 114.1,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute timer running"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 6764102,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Focus on the Disc face, Sprint length (2 minutes, the shortest)."
+      ]
+    },
+    {
+      "file": "focus_take-2_v1.7.0.mp4",
+      "raw": "raw/focus_take-2_v1.7.0.mp4",
+      "tool": "Focus",
+      "take": 2,
+      "task": "Sign the permission slip for the field trip",
+      "duration_s": 18.75,
+      "raw_duration_s": 133.11,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.89
+        },
+        {
+          "moment": "result",
+          "at": 7.23
+        },
+        {
+          "moment": "finish",
+          "at": 15.69
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 11.23,
+          "raw_from": 11.23,
+          "raw_to": 125.59,
+          "real_skipped_s": 114.4,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute timer running"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 5827715,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Focus on the Disc face, Sprint length (2 minutes, the shortest)."
+      ]
+    },
+    {
+      "file": "onboarding_take-1_v1.7.0.mp4",
+      "raw": "raw/onboarding_take-1_v1.7.0.mp4",
+      "tool": "Onboarding",
+      "take": 1,
+      "task": null,
+      "duration_s": 23.45,
+      "raw_duration_s": 23.45,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.79
+        },
+        {
+          "moment": "result",
+          "at": 7.85
+        },
+        {
+          "moment": "finish",
+          "at": 20.39
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 8348475,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "The system notification prompt appears on arriving at Today; the take answers Allow on camera."
+      ]
+    },
+    {
+      "file": "plus-screen_take-1_v1.7.0.mp4",
+      "raw": "raw/plus-screen_take-1_v1.7.0.mp4",
+      "tool": "Tilt Plus",
+      "take": 1,
+      "task": null,
+      "duration_s": 17.15,
+      "raw_duration_s": 17.15,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 0.81
+        },
+        {
+          "moment": "result",
+          "at": 3.32
+        },
+        {
+          "moment": "finish",
+          "at": 14.99
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 7702215,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Prices do not load in the simulator (no App Store); the line 'Prices come from the App Store. They didn't load.' shows. Crop or cover it, or reshoot on a device."
+      ]
+    },
+    {
+      "file": "recap_take-1_v1.7.0.mp4",
+      "raw": "raw/recap_take-1_v1.7.0.mp4",
+      "tool": "Recap",
+      "take": 1,
+      "task": "This week so far",
+      "duration_s": 14.98,
+      "raw_duration_s": 14.98,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.09
+        },
+        {
+          "moment": "result",
+          "at": 3.12
+        },
+        {
+          "moment": "finish",
+          "at": 12.94
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4851633,
+      "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "recap_take-2_v1.7.0.mp4",
+      "raw": "raw/recap_take-2_v1.7.0.mp4",
+      "tool": "Recap",
+      "take": 2,
+      "task": "Last week",
+      "duration_s": 14.8,
+      "raw_duration_s": 14.8,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.08
+        },
+        {
+          "moment": "result",
+          "at": 3.11
+        },
+        {
+          "moment": "finish",
+          "at": 12.86
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 5001874,
+      "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "small-move_take-1_v1.7.0.mp4",
+      "raw": "raw/small-move_take-1_v1.7.0.mp4",
+      "tool": "Easy start",
+      "take": 1,
+      "task": "Run the dishwasher",
+      "duration_s": 18.73,
+      "raw_duration_s": 133.13,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.11
+        },
+        {
+          "moment": "result",
+          "at": 7.07
+        },
+        {
+          "moment": "finish",
+          "at": 15.52
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 11.07,
+          "raw_from": 11.07,
+          "raw_to": 125.47,
+          "real_skipped_s": 114.4,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute glass running"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 10935156,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Small move = Today's 'Easy start' card: smallest thing on the list, a real 2-minute glass."
+      ]
+    },
+    {
+      "file": "small-move_take-2_v1.7.0.mp4",
+      "raw": "raw/small-move_take-2_v1.7.0.mp4",
+      "tool": "Easy start",
+      "take": 2,
+      "task": "Order printer ink",
+      "duration_s": 18.24,
+      "raw_duration_s": 132.45,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.1
+        },
+        {
+          "moment": "result",
+          "at": 6.55
+        },
+        {
+          "moment": "finish",
+          "at": 15.01
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 10.55,
+          "raw_from": 10.55,
+          "raw_to": 124.76,
+          "real_skipped_s": 114.2,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute glass running"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 10172615,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Small move = Today's 'Easy start' card: smallest thing on the list, a real 2-minute glass."
+      ]
+    },
+    {
+      "file": "the-glass_take-1_v1.7.0.mp4",
+      "raw": "raw/the-glass_take-1_v1.7.0.mp4",
+      "tool": "Glass",
+      "take": 1,
+      "task": "Call the dentist to move the cleaning",
+      "duration_s": 20.71,
+      "raw_duration_s": 135.1,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.87
+        },
+        {
+          "moment": "result",
+          "at": 8.09
+        },
+        {
+          "moment": "finish",
+          "at": 16.54
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 12.09,
+          "raw_from": 12.09,
+          "raw_to": 126.48,
+          "real_skipped_s": 114.4,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute glass running"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 11071229,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "The Glass face, 2-minute glass (the shortest)."
+      ]
+    },
+    {
+      "file": "the-glass_take-2_v1.7.0.mp4",
+      "raw": "raw/the-glass_take-2_v1.7.0.mp4",
+      "tool": "Glass",
+      "take": 2,
+      "task": "Sign the permission slip for the field trip",
+      "duration_s": 21.25,
+      "raw_duration_s": 136.01,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.91
+        },
+        {
+          "moment": "result",
+          "at": 8.11
+        },
+        {
+          "moment": "finish",
+          "at": 17.02
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 12.11,
+          "raw_from": 12.11,
+          "raw_to": 126.87,
+          "real_skipped_s": 114.8,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute glass running"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 11839091,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "The Glass face, 2-minute glass (the shortest)."
+      ]
+    },
+    {
+      "file": "time-check_take-1_v1.7.0.mp4",
+      "raw": "raw/time-check_take-1_v1.7.0.mp4",
+      "tool": "Time check",
+      "take": 1,
+      "task": "Guess: a job with steps",
+      "duration_s": 14.44,
+      "raw_duration_s": 14.44,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.62
+        },
+        {
+          "moment": "result",
+          "at": 5.04
+        },
+        {
+          "moment": "finish",
+          "at": 12.45
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 3564253,
+      "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "time-check_take-2_v1.7.0.mp4",
+      "raw": "raw/time-check_take-2_v1.7.0.mp4",
+      "tool": "Time check",
+      "take": 2,
+      "task": "Guess: a longer job",
+      "duration_s": 14.9,
+      "raw_duration_s": 14.9,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 3.55
+        },
+        {
+          "moment": "result",
+          "at": 3.55
+        },
+        {
+          "moment": "finish",
+          "at": 12.97
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 3592734,
+      "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "unstick_take-1_v1.7.0.mp4",
+      "raw": "raw/unstick_take-1_v1.7.0.mp4",
+      "tool": "Unstick",
+      "take": 1,
+      "task": null,
+      "duration_s": 16.7,
+      "raw_duration_s": 16.7,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.31
+        },
+        {
+          "moment": "result",
+          "at": 5.24
+        },
+        {
+          "moment": "finish",
+          "at": 11.57
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 8284569,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Unstick clears blockers, then opens a real 2-minute glass; the clip ends a moment after it starts."
+      ]
+    },
+    {
+      "file": "unstick_take-2_v1.7.0.mp4",
+      "raw": "raw/unstick_take-2_v1.7.0.mp4",
+      "tool": "Unstick",
+      "take": 2,
+      "task": null,
+      "duration_s": 15.33,
+      "raw_duration_s": 15.33,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.31
+        },
+        {
+          "moment": "result",
+          "at": 3.81
+        },
+        {
+          "moment": "finish",
+          "at": 10.16
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 7847549,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Unstick clears blockers, then opens a real 2-minute glass; the clip ends a moment after it starts."
+      ]
+    },
+    {
+      "file": "whole-day_take-1_v1.7.0.mp4",
+      "raw": "raw/whole-day_take-1_v1.7.0.mp4",
+      "tool": "Today, Plan, Tools, Learn",
+      "take": 1,
+      "task": "The seeded day",
+      "duration_s": 23.16,
+      "raw_duration_s": 23.16,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 0.81
+        },
+        {
+          "moment": "result",
+          "at": 11.77
+        },
+        {
+          "moment": "finish",
+          "at": 21.05
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 13155036,
+      "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "wind-down_take-1_v1.7.0.mp4",
+      "raw": "raw/wind-down_take-1_v1.7.0.mp4",
+      "tool": "Wind down",
+      "take": 1,
+      "task": "Call the dentist",
+      "duration_s": 21.23,
+      "raw_duration_s": 21.23,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.83
+        },
+        {
+          "moment": "result",
+          "at": 15.59
+        },
+        {
+          "moment": "finish",
+          "at": 17.63
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4258086,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Wind down has its own night look in light mode."
+      ]
+    },
+    {
+      "file": "wind-down_take-2_v1.7.0.mp4",
+      "raw": "raw/wind-down_take-2_v1.7.0.mp4",
+      "tool": "Wind down",
+      "take": 2,
+      "task": "Pay the water bill",
+      "duration_s": 23.98,
+      "raw_duration_s": 23.98,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.81
+        },
+        {
+          "moment": "result",
+          "at": 18.36
+        },
+        {
+          "moment": "finish",
+          "at": 20.36
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4949071,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Wind down has its own night look in light mode."
+      ]
+    },
+    {
+      "file": "holiday/capture_take-1_v1.7.0.mp4",
+      "raw": "raw/holiday/capture_take-1_v1.7.0.mp4",
+      "tool": "Capture",
+      "take": 1,
+      "task": "Email the landlord tomorrow 9am #home",
+      "duration_s": 13.18,
+      "raw_duration_s": 13.18,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.88
+        },
+        {
+          "moment": "result",
+          "at": 8.35
+        },
+        {
+          "moment": "finish",
+          "at": 11.06
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": true,
+      "holiday_override": "Holiday preview on (the About Tilt developer override's pref, set in simulator data); system clock untouched",
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light, Snow day skin",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4111529,
+      "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "holiday/check-in_take-1_v1.7.0.mp4",
+      "raw": "raw/holiday/check-in_take-1_v1.7.0.mp4",
+      "tool": "Check-in",
+      "take": 1,
+      "task": null,
+      "duration_s": 14.57,
+      "raw_duration_s": 14.57,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.86
+        },
+        {
+          "moment": "result",
+          "at": 1.86
+        },
+        {
+          "moment": "finish",
+          "at": 11.3
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": true,
+      "holiday_override": "Holiday preview on (the About Tilt developer override's pref, set in simulator data); system clock untouched",
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light, Snow day skin",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 6677490,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Check-in is the beam on Today and the full check-in screen."
+      ]
+    },
+    {
+      "file": "holiday/focus_take-1_v1.7.0.mp4",
+      "raw": "raw/holiday/focus_take-1_v1.7.0.mp4",
+      "tool": "Focus",
+      "take": 1,
+      "task": "Write the email to the landlord about the leak",
+      "duration_s": 18.79,
+      "raw_duration_s": 132.97,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.86
+        },
+        {
+          "moment": "result",
+          "at": 7.2
+        },
+        {
+          "moment": "finish",
+          "at": 15.67
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 11.2,
+          "raw_from": 11.2,
+          "raw_to": 125.38,
+          "real_skipped_s": 114.2,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute timer running"
+        }
+      ],
+      "plus": false,
+      "holiday": true,
+      "holiday_override": "Holiday preview on (the About Tilt developer override's pref, set in simulator data); system clock untouched",
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light, Snow day skin",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 6025166,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Focus on the Disc face, Sprint length (2 minutes, the shortest)."
+      ]
+    },
+    {
+      "file": "holiday/small-move_take-1_v1.7.0.mp4",
+      "raw": "raw/holiday/small-move_take-1_v1.7.0.mp4",
+      "tool": "Easy start",
+      "take": 1,
+      "task": "Run the dishwasher",
+      "duration_s": 18.15,
+      "raw_duration_s": 132.16,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.15
+        },
+        {
+          "moment": "result",
+          "at": 6.61
+        },
+        {
+          "moment": "finish",
+          "at": 15.08
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 10.61,
+          "raw_from": 10.61,
+          "raw_to": 124.62,
+          "real_skipped_s": 114.0,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute glass running"
+        }
+      ],
+      "plus": false,
+      "holiday": true,
+      "holiday_override": "Holiday preview on (the About Tilt developer override's pref, set in simulator data); system clock untouched",
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light, Snow day skin",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 10209887,
+      "date_recorded": "2026-12-11",
+      "notes": [
+        "Small move = Today's 'Easy start' card: smallest thing on the list, a real 2-minute glass."
+      ]
+    },
+    {
+      "file": "holiday/twelve-days_take-1_v1.7.0.mp4",
+      "raw": "raw/holiday/twelve-days_take-1_v1.7.0.mp4",
+      "tool": "12 Days of Smaller",
+      "take": 1,
+      "task": "12 Days of Smaller card (preview shows the pair for the 11th)",
+      "duration_s": 13.82,
+      "raw_duration_s": 13.82,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 0.81
+        },
+        {
+          "moment": "result",
+          "at": 4.71
+        },
+        {
+          "moment": "finish",
+          "at": 8.75
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": true,
+      "holiday_override": "Holiday preview on (the About Tilt developer override's pref, set in simulator data); system clock untouched",
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "theme": "light, Snow day skin",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4752196,
+      "date_recorded": "2026-12-11",
+      "notes": []
+    }
+  ]
+}
