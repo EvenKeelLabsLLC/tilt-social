@@ -1,13 +1,41 @@
 {
-  "library": "Tilt footage, first batch",
+  "library": "Tilt footage: 1.7.0 first batch, 1.8.0 re-shoot and new clips",
   "app": "Tilt",
-  "app_version": "1.7.0",
-  "build": "74",
-  "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+  "app_version": "1.8.0",
+  "build": "77",
+  "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
   "device": "iPhone 16 Pro Max simulator, iOS 26.5, light mode, en-US, status bar 9:41",
   "format": "H.264 MP4, constant 30 fps, 1320x2868, no audio",
   "demo_data": "Made-up tasks only; no real names, nothing about health",
-  "updated": "2026-12-11",
+  "versions": {
+    "1.7.0": {
+      "app_version": "1.7.0",
+      "build": "74",
+      "build_note": "Local Release simulator build of the 1.7.0 source (commit e45b586), the same source as TestFlight build 74",
+      "date_recorded": "2026-12-11"
+    },
+    "1.8.0": {
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "date_recorded": "2026-12-19",
+      "skipped": [
+        {
+          "what": "Tilt Plus screen (plus-screen)",
+          "why": "Prices do not load in the simulator (James, 19 Dec 2026)"
+        },
+        {
+          "what": "Cornerman's lock chip (\"1 free a day, then Plus\" with the lock, after the free session is used)",
+          "why": "Left out with the Plus screen (James, 19 Dec 2026); halfway-drifted take 4 ends on its stop note so the lock never shows"
+        }
+      ]
+    }
+  },
+  "counts": {
+    "1.7.0": 32,
+    "1.8.0": 52
+  },
+  "updated": "2026-12-19",
   "clips": [
     {
       "file": "brain-dump_take-1_v1.7.0.mp4",
@@ -42,6 +70,41 @@
       "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
       "size_bytes": 5387351,
       "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "brain-dump_take-1_v1.8.0.mp4",
+      "raw": "raw/brain-dump_take-1_v1.8.0.mp4",
+      "tool": "Brain dump",
+      "take": 1,
+      "task": "buy milk / call the dentist 15 min / pack gym bag tonight",
+      "duration_s": 15.81,
+      "raw_duration_s": 15.81,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.8
+        },
+        {
+          "moment": "result",
+          "at": 10.95
+        },
+        {
+          "moment": "finish",
+          "at": 13.8
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 5360049,
+      "date_recorded": "2026-12-19",
       "notes": []
     },
     {
@@ -80,6 +143,41 @@
       "notes": []
     },
     {
+      "file": "brain-dump_take-2_v1.8.0.mp4",
+      "raw": "raw/brain-dump_take-2_v1.8.0.mp4",
+      "tool": "Brain dump",
+      "take": 2,
+      "task": "pay the water bill / email the coach friday / book a haircut 30 min",
+      "duration_s": 16.66,
+      "raw_duration_s": 16.66,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.93
+        },
+        {
+          "moment": "result",
+          "at": 11.8
+        },
+        {
+          "moment": "finish",
+          "at": 14.66
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 5716422,
+      "date_recorded": "2026-12-19",
+      "notes": []
+    },
+    {
       "file": "bring-it-in_take-1_v1.7.0.mp4",
       "raw": "raw/bring-it-in_take-1_v1.7.0.mp4",
       "tool": "Bring it in",
@@ -112,6 +210,41 @@
       "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
       "size_bytes": 5459930,
       "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "bring-it-in_take-1_v1.8.0.mp4",
+      "raw": "raw/bring-it-in_take-1_v1.8.0.mp4",
+      "tool": "Bring it in",
+      "take": 1,
+      "task": "Paste: five class reminders (made up)",
+      "duration_s": 12.71,
+      "raw_duration_s": 12.71,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.81
+        },
+        {
+          "moment": "result",
+          "at": 7.42
+        },
+        {
+          "moment": "finish",
+          "at": 10.66
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 5429038,
+      "date_recorded": "2026-12-19",
       "notes": []
     },
     {
@@ -152,6 +285,43 @@
       ]
     },
     {
+      "file": "bring-it-in_take-2_v1.8.0.mp4",
+      "raw": "raw/bring-it-in_take-2_v1.8.0.mp4",
+      "tool": "Bring it in",
+      "take": 2,
+      "task": "Photo: Room 12 flyer (made-up demo flyer, 5 dates)",
+      "duration_s": 19.98,
+      "raw_duration_s": 19.98,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.8
+        },
+        {
+          "moment": "result",
+          "at": 12.66
+        },
+        {
+          "moment": "finish",
+          "at": 17.85
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 11955968,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Photo is a free-tier import (3 free); the done card mentions Plus for dates past tomorrow."
+      ]
+    },
+    {
       "file": "capture_take-1_v1.7.0.mp4",
       "raw": "raw/capture_take-1_v1.7.0.mp4",
       "tool": "Capture",
@@ -187,6 +357,41 @@
       "notes": []
     },
     {
+      "file": "capture_take-1_v1.8.0.mp4",
+      "raw": "raw/capture_take-1_v1.8.0.mp4",
+      "tool": "Capture",
+      "take": 1,
+      "task": "Email the landlord tomorrow 9am #home",
+      "duration_s": 12.85,
+      "raw_duration_s": 12.85,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.81
+        },
+        {
+          "moment": "result",
+          "at": 8.21
+        },
+        {
+          "moment": "finish",
+          "at": 10.84
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4076805,
+      "date_recorded": "2026-12-19",
+      "notes": []
+    },
+    {
       "file": "capture_take-2_v1.7.0.mp4",
       "raw": "raw/capture_take-2_v1.7.0.mp4",
       "tool": "Capture",
@@ -219,6 +424,41 @@
       "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
       "size_bytes": 3763262,
       "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "capture_take-2_v1.8.0.mp4",
+      "raw": "raw/capture_take-2_v1.8.0.mp4",
+      "tool": "Capture",
+      "take": 2,
+      "task": "Return the library books 15 min",
+      "duration_s": 12.19,
+      "raw_duration_s": 12.19,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.8
+        },
+        {
+          "moment": "result",
+          "at": 7.45
+        },
+        {
+          "moment": "finish",
+          "at": 10.08
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 3701033,
+      "date_recorded": "2026-12-19",
       "notes": []
     },
     {
@@ -259,6 +499,43 @@
       ]
     },
     {
+      "file": "check-in_take-1_v1.8.0.mp4",
+      "raw": "raw/check-in_take-1_v1.8.0.mp4",
+      "tool": "Check-in",
+      "take": 1,
+      "task": null,
+      "duration_s": 15.86,
+      "raw_duration_s": 15.86,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.51
+        },
+        {
+          "moment": "result",
+          "at": 2.51
+        },
+        {
+          "moment": "finish",
+          "at": 12.42
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 7454970,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Check-in is the beam on Today and the full check-in screen."
+      ]
+    },
+    {
       "file": "check-in_take-2_v1.7.0.mp4",
       "raw": "raw/check-in_take-2_v1.7.0.mp4",
       "tool": "Check-in",
@@ -291,6 +568,43 @@
       "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
       "size_bytes": 5274651,
       "date_recorded": "2026-12-11",
+      "notes": [
+        "Check-in is the beam on Today and the full check-in screen."
+      ]
+    },
+    {
+      "file": "check-in_take-2_v1.8.0.mp4",
+      "raw": "raw/check-in_take-2_v1.8.0.mp4",
+      "tool": "Check-in",
+      "take": 2,
+      "task": null,
+      "duration_s": 12.19,
+      "raw_duration_s": 12.19,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 0.81
+        },
+        {
+          "moment": "result",
+          "at": 3.45
+        },
+        {
+          "moment": "finish",
+          "at": 10.13
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 5148318,
+      "date_recorded": "2026-12-19",
       "notes": [
         "Check-in is the beam on Today and the full check-in screen."
       ]
@@ -354,6 +668,64 @@
       ]
     },
     {
+      "file": "cornerman_take-1_v1.8.0.mp4",
+      "raw": "raw/cornerman_take-1_v1.8.0.mp4",
+      "tool": "Work alongside (Cornerman)",
+      "take": 1,
+      "task": "Sign the permission slip for the field trip",
+      "duration_s": 38.96,
+      "raw_duration_s": 621.04,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.8
+        },
+        {
+          "moment": "result",
+          "at": 12.23
+        },
+        {
+          "moment": "5-minute check-in",
+          "at": 18.23
+        },
+        {
+          "moment": "finish",
+          "at": 31.12
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 16.23,
+          "raw_from": 16.23,
+          "raw_to": 309.79,
+          "real_skipped_s": 293.6,
+          "caption_hint": "5 minutes later",
+          "what": "Cornerman: first 5 minutes"
+        },
+        {
+          "clip_at": 27.15,
+          "raw_from": 320.71,
+          "raw_to": 609.23,
+          "real_skipped_s": 288.5,
+          "caption_hint": "5 minutes later",
+          "what": "Cornerman: last 5 minutes"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 12294524,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "10-minute Cornerman (shortest length). Clip keeps the start, the 5-minute check-in and the finish."
+      ]
+    },
+    {
       "file": "cornerman_take-2_v1.7.0.mp4",
       "raw": "raw/cornerman_take-2_v1.7.0.mp4",
       "tool": "Work alongside (Cornerman)",
@@ -412,6 +784,175 @@
       ]
     },
     {
+      "file": "cornerman_take-2_v1.8.0.mp4",
+      "raw": "raw/cornerman_take-2_v1.8.0.mp4",
+      "tool": "Work alongside (Cornerman)",
+      "take": 2,
+      "task": "Call the dentist to move the cleaning",
+      "duration_s": 39.04,
+      "raw_duration_s": 617.75,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.79
+        },
+        {
+          "moment": "result",
+          "at": 8.33
+        },
+        {
+          "moment": "5-minute check-in",
+          "at": 14.33
+        },
+        {
+          "moment": "finish",
+          "at": 31.21
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 12.33,
+          "raw_from": 12.33,
+          "raw_to": 305.64,
+          "real_skipped_s": 293.3,
+          "caption_hint": "5 minutes later",
+          "what": "Cornerman: first 5 minutes"
+        },
+        {
+          "clip_at": 27.24,
+          "raw_from": 320.55,
+          "raw_to": 605.95,
+          "real_skipped_s": 285.4,
+          "caption_hint": "5 minutes later",
+          "what": "Cornerman: last 5 minutes"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 13413423,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "10-minute Cornerman (shortest length). Clip keeps the start, the 5-minute check-in and the finish."
+      ]
+    },
+    {
+      "file": "first-step_take-1_v1.8.0.mp4",
+      "raw": "raw/first-step_take-1_v1.8.0.mp4",
+      "tool": "Cornerman: the first step",
+      "take": 1,
+      "task": "Write the project update for Friday (Work lane)",
+      "duration_s": 12.43,
+      "raw_duration_s": 12.43,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 4.81
+        },
+        {
+          "moment": "result",
+          "at": 4.81
+        },
+        {
+          "moment": "finish",
+          "at": 8.3
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 3095875,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Work lane: the switch line over the step, the lane's three suggestions; Smaller steps down to the first suggestion, Bigger brings the task's own first step back; a 25-minute glass starts (the clip ends as it runs)."
+      ]
+    },
+    {
+      "file": "first-step_take-2_v1.8.0.mp4",
+      "raw": "raw/first-step_take-2_v1.8.0.mp4",
+      "tool": "Cornerman: the first step",
+      "take": 2,
+      "task": "Write the email to the landlord about the leak (Home lane)",
+      "duration_s": 12.43,
+      "raw_duration_s": 12.43,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 4.81
+        },
+        {
+          "moment": "result",
+          "at": 4.81
+        },
+        {
+          "moment": "finish",
+          "at": 8.3
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 3187168,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Home lane: the switch line over the step, the lane's three suggestions; Smaller steps down to the first suggestion, Bigger brings the task's own first step back; a 25-minute glass starts (the clip ends as it runs)."
+      ]
+    },
+    {
+      "file": "first-step_take-3_v1.8.0.mp4",
+      "raw": "raw/first-step_take-3_v1.8.0.mp4",
+      "tool": "Cornerman: the first step",
+      "take": 3,
+      "task": "Study for the science quiz (School lane)",
+      "duration_s": 12.44,
+      "raw_duration_s": 12.44,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 4.79
+        },
+        {
+          "moment": "result",
+          "at": 4.79
+        },
+        {
+          "moment": "finish",
+          "at": 8.27
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 2948417,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "School lane: the switch line over the step, the lane's three suggestions; Smaller steps down to the first suggestion, Bigger brings the task's own first step back; a 25-minute glass starts (the clip ends as it runs)."
+      ]
+    },
+    {
       "file": "focus_take-1_v1.7.0.mp4",
       "raw": "raw/focus_take-1_v1.7.0.mp4",
       "tool": "Focus",
@@ -455,6 +996,52 @@
       "date_recorded": "2026-12-11",
       "notes": [
         "Focus on the Disc face, Sprint length (2 minutes, the shortest)."
+      ]
+    },
+    {
+      "file": "focus_take-1_v1.8.0.mp4",
+      "raw": "raw/focus_take-1_v1.8.0.mp4",
+      "tool": "Focus",
+      "take": 1,
+      "task": "Write the email to the landlord about the leak",
+      "duration_s": 17.06,
+      "raw_duration_s": 131.33,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.62
+        },
+        {
+          "moment": "result",
+          "at": 5.61
+        },
+        {
+          "moment": "finish",
+          "at": 13.99
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 9.61,
+          "raw_from": 9.61,
+          "raw_to": 123.88,
+          "real_skipped_s": 114.3,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute timer running"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 5572583,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Focus on the Disc face. 1.8: Start on Today's big-thing card arrives running; the length changes to Sprint (2 minutes, the shortest) while it runs."
       ]
     },
     {
@@ -504,6 +1091,490 @@
       ]
     },
     {
+      "file": "focus_take-2_v1.8.0.mp4",
+      "raw": "raw/focus_take-2_v1.8.0.mp4",
+      "tool": "Focus",
+      "take": 2,
+      "task": "Sign the permission slip for the field trip",
+      "duration_s": 17.07,
+      "raw_duration_s": 131.18,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.65
+        },
+        {
+          "moment": "result",
+          "at": 5.62
+        },
+        {
+          "moment": "finish",
+          "at": 14.01
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 9.62,
+          "raw_from": 9.62,
+          "raw_to": 123.73,
+          "real_skipped_s": 114.1,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute timer running"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 5446164,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Focus on the Disc face. 1.8: Start on Today's big-thing card arrives running; the length changes to Sprint (2 minutes, the shortest) while it runs."
+      ]
+    },
+    {
+      "file": "halfway-drifted_take-1_v1.8.0.mp4",
+      "raw": "raw/halfway-drifted_take-1_v1.8.0.mp4",
+      "tool": "Cornerman: halfway, Drifted",
+      "take": 1,
+      "task": "Write the email to the landlord about the leak",
+      "duration_s": 27.66,
+      "raw_duration_s": 320.51,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.8
+        },
+        {
+          "moment": "glass running",
+          "at": 3.7
+        },
+        {
+          "moment": "5-minute check-in",
+          "at": 9.7
+        },
+        {
+          "moment": "moves",
+          "at": 16.83
+        },
+        {
+          "moment": "result",
+          "at": 20.19
+        },
+        {
+          "moment": "finish",
+          "at": 23.7
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 7.7,
+          "raw_from": 7.7,
+          "raw_to": 300.55,
+          "real_skipped_s": 292.9,
+          "caption_hint": "5 minutes later",
+          "what": "Cornerman: first 5 minutes"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 10920444,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "10-minute Cornerman glass, check-in at 5 minutes. Drifted, What happened?, Got distracted, Smaller step, 5 minutes."
+      ]
+    },
+    {
+      "file": "halfway-drifted_take-2_v1.8.0.mp4",
+      "raw": "raw/halfway-drifted_take-2_v1.8.0.mp4",
+      "tool": "Cornerman: halfway, Drifted",
+      "take": 2,
+      "task": "Call the dentist to move the cleaning",
+      "duration_s": 30.59,
+      "raw_duration_s": 324.13,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.82
+        },
+        {
+          "moment": "glass running",
+          "at": 3.71
+        },
+        {
+          "moment": "5-minute check-in",
+          "at": 9.71
+        },
+        {
+          "moment": "moves",
+          "at": 16.85
+        },
+        {
+          "moment": "result",
+          "at": 20.22
+        },
+        {
+          "moment": "finish",
+          "at": 26.61
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 7.71,
+          "raw_from": 7.71,
+          "raw_to": 301.25,
+          "real_skipped_s": 293.5,
+          "caption_hint": "5 minutes later",
+          "what": "Cornerman: first 5 minutes"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 11976636,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "10-minute Cornerman glass, check-in at 5 minutes. Drifted, What happened?, It felt bigger than I thought, Try a smaller step."
+      ]
+    },
+    {
+      "file": "halfway-drifted_take-3_v1.8.0.mp4",
+      "raw": "raw/halfway-drifted_take-3_v1.8.0.mp4",
+      "tool": "Cornerman: halfway, Drifted",
+      "take": 3,
+      "task": "Sign the permission slip for the field trip",
+      "duration_s": 35.2,
+      "raw_duration_s": 444.09,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.78
+        },
+        {
+          "moment": "glass running",
+          "at": 3.47
+        },
+        {
+          "moment": "5-minute check-in",
+          "at": 9.47
+        },
+        {
+          "moment": "moves",
+          "at": 16.62
+        },
+        {
+          "moment": "result",
+          "at": 19.99
+        },
+        {
+          "moment": "finish",
+          "at": 30.57
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 7.47,
+          "raw_from": 7.47,
+          "raw_to": 301.23,
+          "real_skipped_s": 293.8,
+          "caption_hint": "5 minutes later",
+          "what": "Cornerman: first 5 minutes"
+        },
+        {
+          "clip_at": 23.99,
+          "raw_from": 317.75,
+          "raw_to": 432.88,
+          "real_skipped_s": 115.1,
+          "caption_hint": "2 minutes later",
+          "what": "Two minutes, then decide"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 13865768,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "10-minute Cornerman glass, check-in at 5 minutes. Drifted, What happened?, Not feeling it right now, Two minutes, then decide."
+      ]
+    },
+    {
+      "file": "halfway-drifted_take-4_v1.8.0.mp4",
+      "raw": "raw/halfway-drifted_take-4_v1.8.0.mp4",
+      "tool": "Cornerman: halfway, Drifted",
+      "take": 4,
+      "task": "Write the project update for Friday",
+      "duration_s": 32.88,
+      "raw_duration_s": 326.3,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.37
+        },
+        {
+          "moment": "glass running",
+          "at": 4.19
+        },
+        {
+          "moment": "5-minute check-in",
+          "at": 10.19
+        },
+        {
+          "moment": "moves",
+          "at": 17.34
+        },
+        {
+          "moment": "result",
+          "at": 20.72
+        },
+        {
+          "moment": "finish",
+          "at": 29.14
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 8.19,
+          "raw_from": 8.19,
+          "raw_to": 301.61,
+          "real_skipped_s": 293.4,
+          "caption_hint": "5 minutes later",
+          "what": "Cornerman: first 5 minutes"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 11054923,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "10-minute Cornerman glass, check-in at 5 minutes. Drifted, What happened?, Something came up, Leave a stop note. Ends on the stop note with its next step typed, before Save and stop."
+      ]
+    },
+    {
+      "file": "halfway-stuck_take-1_v1.8.0.mp4",
+      "raw": "raw/halfway-stuck_take-1_v1.8.0.mp4",
+      "tool": "Cornerman: halfway, Stuck",
+      "take": 1,
+      "task": "Write the email to the landlord about the leak",
+      "duration_s": 24.85,
+      "raw_duration_s": 318.68,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.78
+        },
+        {
+          "moment": "glass running",
+          "at": 3.52
+        },
+        {
+          "moment": "5-minute check-in",
+          "at": 9.52
+        },
+        {
+          "moment": "result",
+          "at": 14.43
+        },
+        {
+          "moment": "finish",
+          "at": 18.58
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 7.52,
+          "raw_from": 7.52,
+          "raw_to": 301.35,
+          "real_skipped_s": 293.8,
+          "caption_hint": "5 minutes later",
+          "what": "Cornerman: first 5 minutes"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 9555459,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "10-minute Cornerman glass; the check-in comes at 5 minutes. Stuck, A different angle (no switch on the task, so the plain question), Back to it."
+      ]
+    },
+    {
+      "file": "halfway-stuck_take-2_v1.8.0.mp4",
+      "raw": "raw/halfway-stuck_take-2_v1.8.0.mp4",
+      "tool": "Cornerman: halfway, Stuck",
+      "take": 2,
+      "task": "Sign the permission slip for the field trip",
+      "duration_s": 32.87,
+      "raw_duration_s": 619.93,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.01
+        },
+        {
+          "moment": "glass running",
+          "at": 4.02
+        },
+        {
+          "moment": "5-minute check-in",
+          "at": 10.02
+        },
+        {
+          "moment": "result",
+          "at": 15.61
+        },
+        {
+          "moment": "step back",
+          "at": 21.61
+        },
+        {
+          "moment": "finish",
+          "at": 25.2
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 8.02,
+          "raw_from": 8.02,
+          "raw_to": 301.14,
+          "real_skipped_s": 293.1,
+          "caption_hint": "5 minutes later",
+          "what": "Cornerman: first 5 minutes"
+        },
+        {
+          "clip_at": 20.61,
+          "raw_from": 313.73,
+          "raw_to": 607.67,
+          "real_skipped_s": 293.9,
+          "caption_hint": "5 minutes later",
+          "what": "Parked: 5 minutes"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 13639197,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "10-minute Cornerman glass; the check-in comes at 5 minutes. Stuck, Park it 5: the countdown runs in the app, then the same step comes back; Back to it."
+      ]
+    },
+    {
+      "file": "memory-line_take-1_v1.8.0.mp4",
+      "raw": "raw/memory-line_take-1_v1.8.0.mp4",
+      "tool": "Cornerman: the memory line",
+      "take": 1,
+      "task": "Write the email to the landlord about the leak",
+      "duration_s": 12.98,
+      "raw_duration_s": 12.98,
+      "moments": [
+        {
+          "moment": "memory on Today",
+          "at": 3.22
+        },
+        {
+          "moment": "first tap",
+          "at": 4.28
+        },
+        {
+          "moment": "result",
+          "at": 4.47
+        },
+        {
+          "moment": "finish",
+          "at": 8.86
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4533444,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "The first session on this task was yesterday (seeded: a 10-minute session that ended 'Part of it'). This is the second one: the line says only where it stopped, and the step comes back filled in."
+      ]
+    },
+    {
+      "file": "memory-line_take-2_v1.8.0.mp4",
+      "raw": "raw/memory-line_take-2_v1.8.0.mp4",
+      "tool": "Cornerman: the memory line",
+      "take": 2,
+      "task": "Call the dentist to move the cleaning",
+      "duration_s": 18.24,
+      "raw_duration_s": 18.24,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.98
+        },
+        {
+          "moment": "result",
+          "at": 5.98
+        },
+        {
+          "moment": "finish",
+          "at": 13.95
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4960696,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "The first session on this task was yesterday (seeded: a 10-minute session that ended 'Part of it'). This is the second one: the line says only where it stopped, and the step comes back filled in."
+      ]
+    },
+    {
       "file": "onboarding_take-1_v1.7.0.mp4",
       "raw": "raw/onboarding_take-1_v1.7.0.mp4",
       "tool": "Onboarding",
@@ -538,6 +1609,133 @@
       "date_recorded": "2026-12-11",
       "notes": [
         "The system notification prompt appears on arriving at Today; the take answers Allow on camera."
+      ]
+    },
+    {
+      "file": "onboarding_take-1_v1.8.0.mp4",
+      "raw": "raw/onboarding_take-1_v1.8.0.mp4",
+      "tool": "Onboarding",
+      "take": 1,
+      "task": null,
+      "duration_s": 23.16,
+      "raw_duration_s": 23.16,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.78
+        },
+        {
+          "moment": "result",
+          "at": 7.76
+        },
+        {
+          "moment": "finish",
+          "at": 20.1
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 8248494,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "The system notification prompt appears on arriving at Today; the take answers Allow on camera."
+      ]
+    },
+    {
+      "file": "plan-play_take-1_v1.8.0.mp4",
+      "raw": "raw/plan-play_take-1_v1.8.0.mp4",
+      "tool": "Plan: List and the play key",
+      "take": 1,
+      "task": "Write the email to the landlord about the leak",
+      "duration_s": 16.0,
+      "raw_duration_s": 16.0,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.41
+        },
+        {
+          "moment": "list",
+          "at": 2.7
+        },
+        {
+          "moment": "choice",
+          "at": 6.55
+        },
+        {
+          "moment": "result",
+          "at": 10.88
+        },
+        {
+          "moment": "finish",
+          "at": 13.89
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 7201821,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Plan opens on the List with the tasks first; the play key asks Cornerman or Start timer. Start timer: the timer arrives running."
+      ]
+    },
+    {
+      "file": "plan-play_take-2_v1.8.0.mp4",
+      "raw": "raw/plan-play_take-2_v1.8.0.mp4",
+      "tool": "Plan: List and the play key",
+      "take": 2,
+      "task": "Write the email to the landlord about the leak",
+      "duration_s": 14.85,
+      "raw_duration_s": 14.85,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.43
+        },
+        {
+          "moment": "list",
+          "at": 2.7
+        },
+        {
+          "moment": "choice",
+          "at": 6.56
+        },
+        {
+          "moment": "result",
+          "at": 9.79
+        },
+        {
+          "moment": "finish",
+          "at": 12.8
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 5709271,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Plan opens on the List with the tasks first; the play key asks Cornerman or Start timer. Cornerman: opens on the first step."
       ]
     },
     {
@@ -613,6 +1811,41 @@
       "notes": []
     },
     {
+      "file": "recap_take-1_v1.8.0.mp4",
+      "raw": "raw/recap_take-1_v1.8.0.mp4",
+      "tool": "Recap",
+      "take": 1,
+      "task": "This week so far",
+      "duration_s": 14.68,
+      "raw_duration_s": 14.68,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.0
+        },
+        {
+          "moment": "result",
+          "at": 2.99
+        },
+        {
+          "moment": "finish",
+          "at": 12.68
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4646625,
+      "date_recorded": "2026-12-19",
+      "notes": []
+    },
+    {
       "file": "recap_take-2_v1.7.0.mp4",
       "raw": "raw/recap_take-2_v1.7.0.mp4",
       "tool": "Recap",
@@ -646,6 +1879,115 @@
       "size_bytes": 5001874,
       "date_recorded": "2026-12-11",
       "notes": []
+    },
+    {
+      "file": "recap_take-2_v1.8.0.mp4",
+      "raw": "raw/recap_take-2_v1.8.0.mp4",
+      "tool": "Recap",
+      "take": 2,
+      "task": "Last week",
+      "duration_s": 14.84,
+      "raw_duration_s": 14.84,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.03
+        },
+        {
+          "moment": "result",
+          "at": 3.02
+        },
+        {
+          "moment": "finish",
+          "at": 12.79
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4993247,
+      "date_recorded": "2026-12-19",
+      "notes": []
+    },
+    {
+      "file": "settings-gear_take-1_v1.8.0.mp4",
+      "raw": "raw/settings-gear_take-1_v1.8.0.mp4",
+      "tool": "Today: the Settings gear",
+      "take": 1,
+      "task": null,
+      "duration_s": 10.35,
+      "raw_duration_s": 10.35,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 3.22
+        },
+        {
+          "moment": "result",
+          "at": 3.46
+        },
+        {
+          "moment": "finish",
+          "at": 8.46
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4093097,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "The gear beside ? on Today: one tap to Settings."
+      ]
+    },
+    {
+      "file": "settings-gear_take-2_v1.8.0.mp4",
+      "raw": "raw/settings-gear_take-2_v1.8.0.mp4",
+      "tool": "Today: the Settings gear",
+      "take": 2,
+      "task": null,
+      "duration_s": 10.4,
+      "raw_duration_s": 10.4,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 3.25
+        },
+        {
+          "moment": "result",
+          "at": 3.5
+        },
+        {
+          "moment": "finish",
+          "at": 8.44
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4224240,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "The gear beside ? on Today: one tap to Settings. From Low Key, Today's quiet view."
+      ]
     },
     {
       "file": "small-move_take-1_v1.7.0.mp4",
@@ -689,6 +2031,52 @@
       "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
       "size_bytes": 10935156,
       "date_recorded": "2026-12-11",
+      "notes": [
+        "Small move = Today's 'Easy start' card: smallest thing on the list, a real 2-minute glass."
+      ]
+    },
+    {
+      "file": "small-move_take-1_v1.8.0.mp4",
+      "raw": "raw/small-move_take-1_v1.8.0.mp4",
+      "tool": "Easy start",
+      "take": 1,
+      "task": "Run the dishwasher",
+      "duration_s": 18.07,
+      "raw_duration_s": 132.48,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.0
+        },
+        {
+          "moment": "result",
+          "at": 6.12
+        },
+        {
+          "moment": "finish",
+          "at": 14.92
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 10.12,
+          "raw_from": 10.12,
+          "raw_to": 124.53,
+          "real_skipped_s": 114.4,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute glass running"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 10658080,
+      "date_recorded": "2026-12-19",
       "notes": [
         "Small move = Today's 'Easy start' card: smallest thing on the list, a real 2-minute glass."
       ]
@@ -740,6 +2128,134 @@
       ]
     },
     {
+      "file": "small-move_take-2_v1.8.0.mp4",
+      "raw": "raw/small-move_take-2_v1.8.0.mp4",
+      "tool": "Easy start",
+      "take": 2,
+      "task": "Order printer ink",
+      "duration_s": 18.28,
+      "raw_duration_s": 133.11,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.03
+        },
+        {
+          "moment": "result",
+          "at": 6.33
+        },
+        {
+          "moment": "finish",
+          "at": 15.11
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 10.33,
+          "raw_from": 10.33,
+          "raw_to": 125.16,
+          "real_skipped_s": 114.8,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute glass running"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 10166477,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Small move = Today's 'Easy start' card: smallest thing on the list, a real 2-minute glass."
+      ]
+    },
+    {
+      "file": "start-means-start_take-1_v1.8.0.mp4",
+      "raw": "raw/start-means-start_take-1_v1.8.0.mp4",
+      "tool": "Start (Today's big thing)",
+      "take": 1,
+      "task": "Write the email to the landlord about the leak",
+      "duration_s": 13.41,
+      "raw_duration_s": 13.41,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 3.05
+        },
+        {
+          "moment": "result",
+          "at": 3.27
+        },
+        {
+          "moment": "length changed",
+          "at": 7.9
+        },
+        {
+          "moment": "finish",
+          "at": 11.41
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 3553097,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Disc face. Start on Today arrives running; the length changes while it runs and the same session carries on."
+      ]
+    },
+    {
+      "file": "start-means-start_take-2_v1.8.0.mp4",
+      "raw": "raw/start-means-start_take-2_v1.8.0.mp4",
+      "tool": "Start (Today's big thing)",
+      "take": 2,
+      "task": "Write the email to the landlord about the leak",
+      "duration_s": 20.16,
+      "raw_duration_s": 20.16,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 3.0
+        },
+        {
+          "moment": "result",
+          "at": 3.81
+        },
+        {
+          "moment": "length changed",
+          "at": 14.43
+        },
+        {
+          "moment": "finish",
+          "at": 17.94
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 11152818,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Glass face. Start on Today arrives running; the length changes while it runs and the same session carries on."
+      ]
+    },
+    {
       "file": "the-glass_take-1_v1.7.0.mp4",
       "raw": "raw/the-glass_take-1_v1.7.0.mp4",
       "tool": "Glass",
@@ -783,6 +2299,52 @@
       "date_recorded": "2026-12-11",
       "notes": [
         "The Glass face, 2-minute glass (the shortest)."
+      ]
+    },
+    {
+      "file": "the-glass_take-1_v1.8.0.mp4",
+      "raw": "raw/the-glass_take-1_v1.8.0.mp4",
+      "tool": "Glass",
+      "take": 1,
+      "task": "Call the dentist to move the cleaning",
+      "duration_s": 24.3,
+      "raw_duration_s": 137.99,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.62
+        },
+        {
+          "moment": "result",
+          "at": 11.43
+        },
+        {
+          "moment": "finish",
+          "at": 20.2
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 15.43,
+          "raw_from": 15.43,
+          "raw_to": 129.12,
+          "real_skipped_s": 113.7,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute glass running"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 14816109,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "The Glass face (the saved face). 1.8: Start on Today's big-thing card arrives running; Setup changes it to a 2-minute glass (the shortest) while it runs."
       ]
     },
     {
@@ -832,6 +2394,52 @@
       ]
     },
     {
+      "file": "the-glass_take-2_v1.8.0.mp4",
+      "raw": "raw/the-glass_take-2_v1.8.0.mp4",
+      "tool": "Glass",
+      "take": 2,
+      "task": "Sign the permission slip for the field trip",
+      "duration_s": 24.23,
+      "raw_duration_s": 138.29,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.66
+        },
+        {
+          "moment": "result",
+          "at": 11.27
+        },
+        {
+          "moment": "finish",
+          "at": 20.04
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 15.27,
+          "raw_from": 15.27,
+          "raw_to": 129.33,
+          "real_skipped_s": 114.1,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute glass running"
+        }
+      ],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 14744184,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "The Glass face (the saved face). 1.8: Start on Today's big-thing card arrives running; Setup changes it to a 2-minute glass (the shortest) while it runs."
+      ]
+    },
+    {
       "file": "time-check_take-1_v1.7.0.mp4",
       "raw": "raw/time-check_take-1_v1.7.0.mp4",
       "tool": "Time check",
@@ -864,6 +2472,41 @@
       "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
       "size_bytes": 3564253,
       "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "time-check_take-1_v1.8.0.mp4",
+      "raw": "raw/time-check_take-1_v1.8.0.mp4",
+      "tool": "Time check",
+      "take": 1,
+      "task": "Guess: a job with steps",
+      "duration_s": 14.31,
+      "raw_duration_s": 14.31,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.62
+        },
+        {
+          "moment": "result",
+          "at": 4.98
+        },
+        {
+          "moment": "finish",
+          "at": 12.36
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 3852397,
+      "date_recorded": "2026-12-19",
       "notes": []
     },
     {
@@ -902,6 +2545,197 @@
       "notes": []
     },
     {
+      "file": "time-check_take-2_v1.8.0.mp4",
+      "raw": "raw/time-check_take-2_v1.8.0.mp4",
+      "tool": "Time check",
+      "take": 2,
+      "task": "Guess: a longer job",
+      "duration_s": 14.96,
+      "raw_duration_s": 14.96,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 3.55
+        },
+        {
+          "moment": "result",
+          "at": 3.55
+        },
+        {
+          "moment": "finish",
+          "at": 13.02
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 3567261,
+      "date_recorded": "2026-12-19",
+      "notes": []
+    },
+    {
+      "file": "today-cornerman_take-1_v1.8.0.mp4",
+      "raw": "raw/today-cornerman_take-1_v1.8.0.mp4",
+      "tool": "Today: big thing, Cornerman",
+      "take": 1,
+      "task": "Write the email to the landlord about the leak",
+      "duration_s": 8.41,
+      "raw_duration_s": 8.41,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 3.5
+        },
+        {
+          "moment": "result",
+          "at": 3.73
+        },
+        {
+          "moment": "finish",
+          "at": 6.34
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 2827030,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Today's big-thing card sits under the beam; its Cornerman key opens straight on the first step."
+      ]
+    },
+    {
+      "file": "today-cornerman_take-2_v1.8.0.mp4",
+      "raw": "raw/today-cornerman_take-2_v1.8.0.mp4",
+      "tool": "Today: big thing, Cornerman",
+      "take": 2,
+      "task": "Sign the permission slip for the field trip",
+      "duration_s": 8.37,
+      "raw_duration_s": 8.37,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 3.42
+        },
+        {
+          "moment": "result",
+          "at": 3.65
+        },
+        {
+          "moment": "finish",
+          "at": 6.26
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 2637235,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Today's big-thing card sits under the beam; its Cornerman key opens straight on the first step."
+      ]
+    },
+    {
+      "file": "tools-cornerman_take-1_v1.8.0.mp4",
+      "raw": "raw/tools-cornerman_take-1_v1.8.0.mp4",
+      "tool": "Tools: the Cornerman card",
+      "take": 1,
+      "task": "Write the email to the landlord about the leak",
+      "duration_s": 11.17,
+      "raw_duration_s": 11.17,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.42
+        },
+        {
+          "moment": "card",
+          "at": 2.68
+        },
+        {
+          "moment": "result",
+          "at": 6.31
+        },
+        {
+          "moment": "finish",
+          "at": 9.12
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 3676033,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "The Cornerman card leads Tools; its main key starts on today's big thing at the first step."
+      ]
+    },
+    {
+      "file": "tools-cornerman_take-2_v1.8.0.mp4",
+      "raw": "raw/tools-cornerman_take-2_v1.8.0.mp4",
+      "tool": "Tools: the Cornerman card",
+      "take": 2,
+      "task": "Sign the permission slip for the field trip",
+      "duration_s": 11.19,
+      "raw_duration_s": 11.19,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.42
+        },
+        {
+          "moment": "card",
+          "at": 2.66
+        },
+        {
+          "moment": "result",
+          "at": 6.31
+        },
+        {
+          "moment": "finish",
+          "at": 9.12
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 3603565,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "The Cornerman card leads Tools; its main key starts on today's big thing at the first step."
+      ]
+    },
+    {
       "file": "unstick_take-1_v1.7.0.mp4",
       "raw": "raw/unstick_take-1_v1.7.0.mp4",
       "tool": "Unstick",
@@ -934,6 +2768,43 @@
       "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
       "size_bytes": 8284569,
       "date_recorded": "2026-12-11",
+      "notes": [
+        "Unstick clears blockers, then opens a real 2-minute glass; the clip ends a moment after it starts."
+      ]
+    },
+    {
+      "file": "unstick_take-1_v1.8.0.mp4",
+      "raw": "raw/unstick_take-1_v1.8.0.mp4",
+      "tool": "Unstick",
+      "take": 1,
+      "task": null,
+      "duration_s": 16.58,
+      "raw_duration_s": 16.58,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.28
+        },
+        {
+          "moment": "result",
+          "at": 5.22
+        },
+        {
+          "moment": "finish",
+          "at": 11.41
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 8237489,
+      "date_recorded": "2026-12-19",
       "notes": [
         "Unstick clears blockers, then opens a real 2-minute glass; the clip ends a moment after it starts."
       ]
@@ -976,6 +2847,43 @@
       ]
     },
     {
+      "file": "unstick_take-2_v1.8.0.mp4",
+      "raw": "raw/unstick_take-2_v1.8.0.mp4",
+      "tool": "Unstick",
+      "take": 2,
+      "task": null,
+      "duration_s": 14.94,
+      "raw_duration_s": 14.94,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.28
+        },
+        {
+          "moment": "result",
+          "at": 3.74
+        },
+        {
+          "moment": "finish",
+          "at": 9.81
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 7782267,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Unstick clears blockers, then opens a real 2-minute glass; the clip ends a moment after it starts."
+      ]
+    },
+    {
       "file": "whole-day_take-1_v1.7.0.mp4",
       "raw": "raw/whole-day_take-1_v1.7.0.mp4",
       "tool": "Today, Plan, Tools, Learn",
@@ -1011,6 +2919,41 @@
       "notes": []
     },
     {
+      "file": "whole-day_take-1_v1.8.0.mp4",
+      "raw": "raw/whole-day_take-1_v1.8.0.mp4",
+      "tool": "Today, Plan, Tools, Learn",
+      "take": 1,
+      "task": "The seeded day",
+      "duration_s": 23.25,
+      "raw_duration_s": 23.25,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 0.81
+        },
+        {
+          "moment": "result",
+          "at": 11.81
+        },
+        {
+          "moment": "finish",
+          "at": 21.12
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 12674122,
+      "date_recorded": "2026-12-19",
+      "notes": []
+    },
+    {
       "file": "wind-down_take-1_v1.7.0.mp4",
       "raw": "raw/wind-down_take-1_v1.7.0.mp4",
       "tool": "Wind down",
@@ -1043,6 +2986,43 @@
       "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
       "size_bytes": 4258086,
       "date_recorded": "2026-12-11",
+      "notes": [
+        "Wind down has its own night look in light mode."
+      ]
+    },
+    {
+      "file": "wind-down_take-1_v1.8.0.mp4",
+      "raw": "raw/wind-down_take-1_v1.8.0.mp4",
+      "tool": "Wind down",
+      "take": 1,
+      "task": "Call the dentist",
+      "duration_s": 20.93,
+      "raw_duration_s": 20.93,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.81
+        },
+        {
+          "moment": "result",
+          "at": 15.34
+        },
+        {
+          "moment": "finish",
+          "at": 17.32
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4270440,
+      "date_recorded": "2026-12-19",
       "notes": [
         "Wind down has its own night look in light mode."
       ]
@@ -1085,6 +3065,43 @@
       ]
     },
     {
+      "file": "wind-down_take-2_v1.8.0.mp4",
+      "raw": "raw/wind-down_take-2_v1.8.0.mp4",
+      "tool": "Wind down",
+      "take": 2,
+      "task": "Pay the water bill",
+      "duration_s": 23.56,
+      "raw_duration_s": 23.56,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.76
+        },
+        {
+          "moment": "result",
+          "at": 18.08
+        },
+        {
+          "moment": "finish",
+          "at": 20.06
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": false,
+      "holiday_override": null,
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4815694,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Wind down has its own night look in light mode."
+      ]
+    },
+    {
       "file": "holiday/capture_take-1_v1.7.0.mp4",
       "raw": "raw/holiday/capture_take-1_v1.7.0.mp4",
       "tool": "Capture",
@@ -1120,6 +3137,41 @@
       "notes": []
     },
     {
+      "file": "holiday/capture_take-1_v1.8.0.mp4",
+      "raw": "raw/holiday/capture_take-1_v1.8.0.mp4",
+      "tool": "Capture",
+      "take": 1,
+      "task": "Email the landlord tomorrow 9am #home",
+      "duration_s": 12.88,
+      "raw_duration_s": 12.88,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.81
+        },
+        {
+          "moment": "result",
+          "at": 8.1
+        },
+        {
+          "moment": "finish",
+          "at": 10.76
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": true,
+      "holiday_override": "Holiday preview on (the About Tilt developer override's pref, set in simulator data); system clock untouched",
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light, Snow day skin",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4072986,
+      "date_recorded": "2026-12-19",
+      "notes": []
+    },
+    {
       "file": "holiday/check-in_take-1_v1.7.0.mp4",
       "raw": "raw/holiday/check-in_take-1_v1.7.0.mp4",
       "tool": "Check-in",
@@ -1152,6 +3204,43 @@
       "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
       "size_bytes": 6677490,
       "date_recorded": "2026-12-11",
+      "notes": [
+        "Check-in is the beam on Today and the full check-in screen."
+      ]
+    },
+    {
+      "file": "holiday/check-in_take-1_v1.8.0.mp4",
+      "raw": "raw/holiday/check-in_take-1_v1.8.0.mp4",
+      "tool": "Check-in",
+      "take": 1,
+      "task": null,
+      "duration_s": 14.38,
+      "raw_duration_s": 14.38,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 1.81
+        },
+        {
+          "moment": "result",
+          "at": 1.81
+        },
+        {
+          "moment": "finish",
+          "at": 11.16
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": true,
+      "holiday_override": "Holiday preview on (the About Tilt developer override's pref, set in simulator data); system clock untouched",
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light, Snow day skin",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 6558156,
+      "date_recorded": "2026-12-19",
       "notes": [
         "Check-in is the beam on Today and the full check-in screen."
       ]
@@ -1203,6 +3292,52 @@
       ]
     },
     {
+      "file": "holiday/focus_take-1_v1.8.0.mp4",
+      "raw": "raw/holiday/focus_take-1_v1.8.0.mp4",
+      "tool": "Focus",
+      "take": 1,
+      "task": "Write the email to the landlord about the leak",
+      "duration_s": 17.08,
+      "raw_duration_s": 131.42,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.64
+        },
+        {
+          "moment": "result",
+          "at": 5.62
+        },
+        {
+          "moment": "finish",
+          "at": 14.0
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 9.62,
+          "raw_from": 9.62,
+          "raw_to": 123.96,
+          "real_skipped_s": 114.3,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute timer running"
+        }
+      ],
+      "plus": false,
+      "holiday": true,
+      "holiday_override": "Holiday preview on (the About Tilt developer override's pref, set in simulator data); system clock untouched",
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light, Snow day skin",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 5797449,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Focus on the Disc face. 1.8: Start on Today's big-thing card arrives running; the length changes to Sprint (2 minutes, the shortest) while it runs."
+      ]
+    },
+    {
       "file": "holiday/small-move_take-1_v1.7.0.mp4",
       "raw": "raw/holiday/small-move_take-1_v1.7.0.mp4",
       "tool": "Easy start",
@@ -1249,6 +3384,52 @@
       ]
     },
     {
+      "file": "holiday/small-move_take-1_v1.8.0.mp4",
+      "raw": "raw/holiday/small-move_take-1_v1.8.0.mp4",
+      "tool": "Easy start",
+      "take": 1,
+      "task": "Run the dishwasher",
+      "duration_s": 18.04,
+      "raw_duration_s": 132.71,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 2.0
+        },
+        {
+          "moment": "result",
+          "at": 6.15
+        },
+        {
+          "moment": "finish",
+          "at": 14.95
+        }
+      ],
+      "cuts": [
+        {
+          "clip_at": 10.16,
+          "raw_from": 10.16,
+          "raw_to": 124.83,
+          "real_skipped_s": 114.7,
+          "caption_hint": "2 minutes later",
+          "what": "2-minute glass running"
+        }
+      ],
+      "plus": false,
+      "holiday": true,
+      "holiday_override": "Holiday preview on (the About Tilt developer override's pref, set in simulator data); system clock untouched",
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light, Snow day skin",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 9314538,
+      "date_recorded": "2026-12-19",
+      "notes": [
+        "Small move = Today's 'Easy start' card: smallest thing on the list, a real 2-minute glass."
+      ]
+    },
+    {
       "file": "holiday/twelve-days_take-1_v1.7.0.mp4",
       "raw": "raw/holiday/twelve-days_take-1_v1.7.0.mp4",
       "tool": "12 Days of Smaller",
@@ -1281,6 +3462,41 @@
       "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
       "size_bytes": 4752196,
       "date_recorded": "2026-12-11",
+      "notes": []
+    },
+    {
+      "file": "holiday/twelve-days_take-1_v1.8.0.mp4",
+      "raw": "raw/holiday/twelve-days_take-1_v1.8.0.mp4",
+      "tool": "12 Days of Smaller",
+      "take": 1,
+      "task": "12 Days of Smaller card (the card for the shoot day; Dec 19 is day 7 of 12)",
+      "duration_s": 13.44,
+      "raw_duration_s": 13.44,
+      "moments": [
+        {
+          "moment": "first tap",
+          "at": 0.81
+        },
+        {
+          "moment": "result",
+          "at": 4.44
+        },
+        {
+          "moment": "finish",
+          "at": 8.44
+        }
+      ],
+      "cuts": [],
+      "plus": false,
+      "holiday": true,
+      "holiday_override": "Holiday preview on (the About Tilt developer override's pref, set in simulator data); system clock untouched",
+      "app_version": "1.8.0",
+      "build": "77",
+      "build_note": "Local Release simulator build of the 1.8.0 source (commit 4118d1e), the same source as build 77. Footage-only switch: Holiday mode follows its preview setting only, because the device date was inside Holiday mode's dates (Dec 12 to Jan 1)",
+      "theme": "light, Snow day skin",
+      "device": "iPhone 16 Pro Max simulator, iOS 26.5, en-US",
+      "size_bytes": 4715558,
+      "date_recorded": "2026-12-19",
       "notes": []
     }
   ]

@@ -1,0 +1,337 @@
+{
+  "campaign": "In your corner",
+  "videos": [
+    {
+      "n": 1,
+      "file": "corner-01-someone-beside-you-v1-music.mp4",
+      "file_no_music": "corner-01-someone-beside-you-v1.mp4",
+      "headlines": [
+        "You can start anything if someone's beside you.",
+        "So we built the someone."
+      ],
+      "end_card": [
+        "Someone in your corner.",
+        "Tilt",
+        "Made for ADHD brains.",
+        "Free on the App Store"
+      ],
+      "duration_s": 12.53,
+      "music": "ES_Pixel Sky - AEILO",
+      "music_from_s": 44.0,
+      "sources": [
+        {
+          "clip": "today-cornerman_take-1_v1.8.0.mp4",
+          "from": 0.3,
+          "to": 7.14,
+          "task": "Write the email to the landlord about the leak",
+          "cuts": []
+        },
+        {
+          "clip": "first-step_take-2_v1.8.0.mp4",
+          "from": 6.6,
+          "to": 9.1,
+          "task": "Write the email to the landlord about the leak (Home lane)",
+          "cuts": []
+        }
+      ],
+      "app_version": "1.8.0",
+      "build": "77",
+      "format": "1080x1920, 30 fps, H.264, AAC 192 kbps (music version)"
+    },
+    {
+      "n": 2,
+      "file": "corner-02-halfway-it-checks-in-v1-music.mp4",
+      "file_no_music": "corner-02-halfway-it-checks-in-v1.mp4",
+      "headlines": [
+        "Halfway, it checks in. Once."
+      ],
+      "end_card": [
+        "Someone in your corner.",
+        "Tilt",
+        "Made for ADHD brains.",
+        "Free on the App Store"
+      ],
+      "duration_s": 27.4,
+      "music": "ES_Go On (Instrumental Version) - Ruzer",
+      "music_from_s": 33.0,
+      "sources": [
+        {
+          "clip": "halfway-drifted_take-1_v1.8.0.mp4",
+          "from": 0.3,
+          "to": 24.5,
+          "task": "Write the email to the landlord about the leak",
+          "cuts": [
+            {
+              "at": 7.7,
+              "caption": "5 minutes later",
+              "real_skipped_s": 292.9
+            }
+          ]
+        }
+      ],
+      "app_version": "1.8.0",
+      "build": "77",
+      "format": "1080x1920, 30 fps, H.264, AAC 192 kbps (music version)"
+    },
+    {
+      "n": 3,
+      "file": "corner-03-never-says-try-harder-v1-music.mp4",
+      "file_no_music": "corner-03-never-says-try-harder-v1.mp4",
+      "headlines": [
+        "Stuck? It never says try harder."
+      ],
+      "end_card": [
+        "Someone in your corner.",
+        "Tilt",
+        "Made for ADHD brains.",
+        "Free on the App Store"
+      ],
+      "duration_s": 22.27,
+      "music": "ES_This Is It (Instrumental Version) - Humblebee",
+      "music_from_s": 1.0,
+      "sources": [
+        {
+          "clip": "halfway-stuck_take-1_v1.8.0.mp4",
+          "from": 0.3,
+          "to": 19.38,
+          "task": "Write the email to the landlord about the leak",
+          "cuts": [
+            {
+              "at": 7.52,
+              "caption": "5 minutes later",
+              "real_skipped_s": 293.8
+            }
+          ]
+        }
+      ],
+      "app_version": "1.8.0",
+      "build": "77",
+      "format": "1080x1920, 30 fps, H.264, AAC 192 kbps (music version)"
+    },
+    {
+      "n": 4,
+      "file": "corner-04-asks-what-happened-v1-music.mp4",
+      "file_no_music": "corner-04-asks-what-happened-v1.mp4",
+      "headlines": [
+        "Drifted? It asks what happened."
+      ],
+      "end_card": [
+        "Someone in your corner.",
+        "Tilt",
+        "Made for ADHD brains.",
+        "Free on the App Store"
+      ],
+      "duration_s": 34.27,
+      "music": "ES_Afterglow (Instrumental Version) - Gamma Skies",
+      "music_from_s": 39.5,
+      "sources": [
+        {
+          "clip": "halfway-drifted_take-3_v1.8.0.mp4",
+          "from": 0.3,
+          "to": 31.37,
+          "task": "Sign the permission slip for the field trip",
+          "cuts": [
+            {
+              "at": 7.47,
+              "caption": "5 minutes later",
+              "real_skipped_s": 293.8
+            },
+            {
+              "at": 23.99,
+              "caption": "2 minutes later",
+              "real_skipped_s": 115.1
+            }
+          ]
+        }
+      ],
+      "app_version": "1.8.0",
+      "build": "77",
+      "format": "1080x1920, 30 fps, H.264, AAC 192 kbps (music version)"
+    },
+    {
+      "n": 5,
+      "file": "corner-05-remembers-where-you-stopped-v1-music.mp4",
+      "file_no_music": "corner-05-remembers-where-you-stopped-v1.mp4",
+      "headlines": [
+        "It remembers where you stopped."
+      ],
+      "end_card": [
+        "Someone in your corner.",
+        "Tilt",
+        "Made for ADHD brains.",
+        "Free on the App Store"
+      ],
+      "duration_s": 12.57,
+      "music": "ES_Time Is Now - Aiyo",
+      "music_from_s": 47.5,
+      "sources": [
+        {
+          "clip": "memory-line_take-1_v1.8.0.mp4",
+          "from": 0.3,
+          "to": 9.66,
+          "task": "Write the email to the landlord about the leak",
+          "cuts": []
+        }
+      ],
+      "app_version": "1.8.0",
+      "build": "77",
+      "format": "1080x1920, 30 fps, H.264, AAC 192 kbps (music version)"
+    },
+    {
+      "n": 6,
+      "file": "corner-06-first-step-too-big-v1-music.mp4",
+      "file_no_music": "corner-06-first-step-too-big-v1.mp4",
+      "headlines": [
+        "First step too big? Smaller."
+      ],
+      "end_card": [
+        "Someone in your corner.",
+        "Tilt",
+        "Made for ADHD brains.",
+        "Free on the App Store"
+      ],
+      "duration_s": 12.0,
+      "music": "ES_Zero Gravity - Ruzer",
+      "music_from_s": 22.5,
+      "sources": [
+        {
+          "clip": "first-step_take-1_v1.8.0.mp4",
+          "from": 0.3,
+          "to": 9.1,
+          "task": "Write the project update for Friday (Work lane)",
+          "cuts": []
+        }
+      ],
+      "app_version": "1.8.0",
+      "build": "77",
+      "format": "1080x1920, 30 fps, H.264, AAC 192 kbps (music version)"
+    },
+    {
+      "n": 7,
+      "file": "corner-07-already-running-v1-music.mp4",
+      "file_no_music": "corner-07-already-running-v1.mp4",
+      "headlines": [
+        "Tap Start. It's already running."
+      ],
+      "end_card": [
+        "Someone in your corner.",
+        "Tilt",
+        "Made for ADHD brains.",
+        "Free on the App Store"
+      ],
+      "duration_s": 15.1,
+      "music": "ES_All We Need - Ooyy",
+      "music_from_s": 21.5,
+      "sources": [
+        {
+          "clip": "start-means-start_take-1_v1.8.0.mp4",
+          "from": 0.3,
+          "to": 12.21,
+          "task": "Write the email to the landlord about the leak",
+          "cuts": []
+        }
+      ],
+      "app_version": "1.8.0",
+      "build": "77",
+      "format": "1080x1920, 30 fps, H.264, AAC 192 kbps (music version)"
+    },
+    {
+      "n": 8,
+      "file": "corner-08-big-thing-on-top-v1-music.mp4",
+      "file_no_music": "corner-08-big-thing-on-top-v1.mp4",
+      "headlines": [
+        "Your big thing. Top of the screen."
+      ],
+      "end_card": [
+        "Someone in your corner.",
+        "Tilt",
+        "Made for ADHD brains.",
+        "Free on the App Store"
+      ],
+      "duration_s": 9.97,
+      "music": "ES_Feel Something Again - Hallman",
+      "music_from_s": 30.0,
+      "sources": [
+        {
+          "clip": "today-cornerman_take-2_v1.8.0.mp4",
+          "from": 0.3,
+          "to": 7.06,
+          "task": "Sign the permission slip for the field trip",
+          "cuts": []
+        }
+      ],
+      "app_version": "1.8.0",
+      "build": "77",
+      "format": "1080x1920, 30 fps, H.264, AAC 192 kbps (music version)"
+    },
+    {
+      "n": 9,
+      "file": "corner-09-park-it-for-5-v1-music.mp4",
+      "file_no_music": "corner-09-park-it-for-5-v1.mp4",
+      "headlines": [
+        "Park it for 5. It comes back."
+      ],
+      "end_card": [
+        "Someone in your corner.",
+        "Tilt",
+        "Made for ADHD brains.",
+        "Free on the App Store"
+      ],
+      "duration_s": 28.9,
+      "music": "ES_Never Saw It Coming - Hallmore",
+      "music_from_s": 15.5,
+      "sources": [
+        {
+          "clip": "halfway-stuck_take-2_v1.8.0.mp4",
+          "from": 0.3,
+          "to": 26.0,
+          "task": "Sign the permission slip for the field trip",
+          "cuts": [
+            {
+              "at": 8.02,
+              "caption": "5 minutes later",
+              "real_skipped_s": 293.1
+            },
+            {
+              "at": 20.61,
+              "caption": "5 minutes later",
+              "real_skipped_s": 293.9
+            }
+          ]
+        }
+      ],
+      "app_version": "1.8.0",
+      "build": "77",
+      "format": "1080x1920, 30 fps, H.264, AAC 192 kbps (music version)"
+    },
+    {
+      "n": 10,
+      "file": "corner-10-out-of-your-head-v1-music.mp4",
+      "file_no_music": "corner-10-out-of-your-head-v1.mp4",
+      "headlines": [
+        "Out of your head in two taps."
+      ],
+      "end_card": [
+        "Someone in your corner.",
+        "Tilt",
+        "Made for ADHD brains.",
+        "Free on the App Store"
+      ],
+      "duration_s": 14.53,
+      "music": "ES_Not a Saint - Hallmore",
+      "music_from_s": 14.0,
+      "sources": [
+        {
+          "clip": "capture_take-1_v1.8.0.mp4",
+          "from": 0.3,
+          "to": 11.64,
+          "task": "Email the landlord tomorrow 9am #home",
+          "cuts": []
+        }
+      ],
+      "app_version": "1.8.0",
+      "build": "77",
+      "format": "1080x1920, 30 fps, H.264, AAC 192 kbps (music version)"
+    }
+  ]
+}
